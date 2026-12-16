@@ -406,6 +406,11 @@ scheduler_events = {
 		# this sweep is what catches a closed order's demand
 		"navgold_custom.navgold_custom.custom_script.material_request.material_request.retire_settled_demand",
 	],
+	# Buyer-PII retention (Amazon DPP). Dry-run only until the site config sets
+	# amazon_pii_purge_live: 1. Long queue: the backlog can take several runs to clear.
+	"daily_long": [
+		"navgold_custom.navgold_custom.amazon_pricing.amazon_pii_retention.scheduled_purge_buyer_pii",
+	],
 }
 
 website_route_rules = [
