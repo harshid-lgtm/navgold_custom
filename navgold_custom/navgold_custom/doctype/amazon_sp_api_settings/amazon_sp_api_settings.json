@@ -79,7 +79,7 @@
 		},
 		{
 			"fieldname": "refresh_token",
-			"fieldtype": "Text",
+			"fieldtype": "Password",
 			"label": "Refresh Token",
 			"reqd": 1
 		},
