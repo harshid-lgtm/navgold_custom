@@ -74,7 +74,7 @@ class AmazonRepository:
 		self.instance_params = {
 			"client_id": self.amz_setting.client_id,
 			"client_secret": self.amz_setting.get_password("client_secret"),
-			"refresh_token": self.amz_setting.refresh_token,
+			"refresh_token": self.amz_setting.get_password("refresh_token"),
 			"country_code": self.amz_setting.country,
 		}
 

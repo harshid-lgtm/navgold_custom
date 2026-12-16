@@ -68,7 +68,7 @@ class AmazonSPAPISettings(Document):
 		mfn_postage_fee_account_head: DF.Link
 		parent_item_group: DF.Link
 		price_list: DF.Link
-		refresh_token: DF.Text
+		refresh_token: DF.Password
 		return_invoice_stock_adjustment_before: DF.Date | None
 		sync_selected_date_only: DF.Check
 		taxes_charges: DF.Check
